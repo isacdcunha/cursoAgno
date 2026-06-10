@@ -1,0 +1,21 @@
+[project]
+name = "cursoagno"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agno>=2.6.12",
+    "chonkie>=1.6.8",
+    "chromadb>=1.5.9",
+    "ddgs>=9.14.4",
+    "fastapi>=0.136.3",
+    "groq>=1.4.0",
+    "openai>=2.41.0",
+    "pypdf>=6.13.1",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy>=2.0.50",
+    "tavily-python>=0.7.25",
+    "uvicorn>=0.49.0",
+    "yfinance>=1.4.1",
+]

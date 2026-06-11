@@ -3,3 +3,8 @@
 __pycache__/
 tmp/
 *.db
+*.sqlite
+*.sqlite3
+agno_sessions/
+.vscode/
+.pytest_cache/
